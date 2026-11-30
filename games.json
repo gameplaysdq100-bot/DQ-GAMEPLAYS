@@ -922,7 +922,7 @@
       "links": [
         {
           "label": "Poppy Playtime Chapter 2 v1.42 para Android",
-          "url": "https://www.mediafire.com/file/40ffr6np2mo65g9/poppy%20playtime%20chapter%202%20v1.42%20-%20espacioapk.com.apk/file"
+          "url": "https://www.mediafire.com/file/vynwor5qynb43z2/Poppy-Playtime-Chapter-2-v1-42.apk/file"
         }
       ],
       "image": "poppy-playtime-capitulo-2-v1-42.png"
@@ -1146,7 +1146,7 @@
       "links": [
         {
           "label": "Poppy Playtime Capítulo 1 v1.0.18 para Android",
-          "url": "https://www.mediafire.com/file/cc1338960hyor1h/poppy%20playtime%20v1.0.18%20-%20espacioapk.com.apk/file"
+          "url": "https://www.mediafire.com/file/dswcos1z8793rr7/Poppy-Playtime-Chapter-1-v1-0-18.apk/file"
         }
       ],
       "image": "poppy-playtime-capitulo-1-v1-0-18.png"
@@ -1601,6 +1601,43 @@
         }
       ],
       "image": "little-nightmares-1-4.png"
+    },
+    {
+      "id": "limbo-1-38",
+      "name": "LIMBO",
+      "version": "1.38",
+      "platform": "Android",
+      "category": "Terror y aventura",
+      "icon": "🌑",
+      "short": "LIMBO 1.38 para Android. Acompaña a un misterioso niño en una oscura aventura llena de acertijos, trampas mortales y criaturas aterradoras.",
+      "description": "LIMBO 1.38 es un videojuego independiente de aventura, plataformas y rompecabezas desarrollado por Playdead para dispositivos Android. La historia sigue a un niño que despierta en un misterioso bosque y comienza un peligroso viaje en busca de su hermana desaparecida. Explora escenarios oscuros y misteriosos, resuelve acertijos, supera trampas mortales y escapa de criaturas peligrosas que intentarán acabar con tu vida. Con una impresionante ambientación en blanco y negro, efectos de sonido envolventes y una narrativa misteriosa, LIMBO ofrece una experiencia única de exploración y supervivencia.",
+      "features": [
+        "Versión 1.38 para dispositivos Android.",
+        "Desarrollado por Playdead.",
+        "Aventura protagonizada por un misterioso niño.",
+        "Explora un mundo oscuro con una estética en blanco y negro.",
+        "Resuelve numerosos acertijos y rompecabezas.",
+        "Supera trampas mortales y obstáculos ambientales.",
+        "Enfréntate a criaturas peligrosas y misteriosas.",
+        "Escapa de arañas gigantes y otros enemigos.",
+        "Explora bosques, instalaciones industriales y escenarios abandonados.",
+        "Utiliza objetos del entorno para resolver desafíos.",
+        "Física y mecánicas de plataformas integradas en los rompecabezas.",
+        "Ambientación sonora envolvente y efectos de sonido inquietantes.",
+        "Narrativa misteriosa que deja espacio para la interpretación.",
+        "Controles táctiles adaptados para dispositivos móviles.",
+        "Compatibilidad con mandos Bluetooth.",
+        "Compatible con Google Play Games para logros y guardado en la nube.",
+        "Permite jugar sin conexión a Internet.",
+        "Mejoras menores de funcionamiento en la versión 1.38."
+      ],
+      "links": [
+        {
+          "label": "LIMBO 1.38 para Android",
+          "url": "https://www.mediafire.com/file/622v5wg4j2lwclu/limbo-1.38.apk/file"
+        }
+      ],
+      "image": "limbo-1-38.png"
     },
     {
       "id": "the-bloop-addon-minecraft",
