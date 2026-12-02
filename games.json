@@ -1000,6 +1000,41 @@
       "image": "actions-and-stuff-1-12.jpg"
     },
     {
+      "id": "terraria-1-4-6-2",
+      "name": "Terraria",
+      "version": "1.4.6.2",
+      "platform": "Android",
+      "category": "Aventura y supervivencia",
+      "icon": "⚔️",
+      "short": "Terraria 1.4.6.2 para Android. Explora mundos enormes, construye refugios, fabrica armas, derrota jefes y descubre todos los secretos de esta aventura sandbox.",
+      "description": "Terraria 1.4.6.2 es una versión identificada con la actualización Hotfix de Terraria para Android. El juego ofrece una experiencia de aventura, exploración, construcción y supervivencia donde podrás explorar mundos generados aleatoriamente, recolectar recursos, fabricar herramientas, construir estructuras y enfrentarte a peligrosos enemigos y jefes. La actualización 1.4.6 introduce mejoras relacionadas con el juego multiplataforma mediante conexión de red local, correcciones de errores y ajustes generales. La disponibilidad y compatibilidad de las características pueden variar según la compilación de Android utilizada.",
+      "features": [
+        "Versión 1.4.6.2 identificada para Android.",
+        "Basado en Terraria y su actualización 1.4.6.",
+        "Explora mundos generados de forma aleatoria.",
+        "Construye casas, refugios y enormes estructuras.",
+        "Recolecta recursos y fabrica herramientas, armas y armaduras.",
+        "Enfréntate a numerosos enemigos y jefes.",
+        "Descubre biomas, cuevas, mazmorras y tesoros ocultos.",
+        "Encuentra cientos de objetos, accesorios y materiales.",
+        "Personaliza tu personaje con diferentes armaduras y apariencias.",
+        "Explora semillas especiales y descubre mundos únicos.",
+        "Disfruta de diferentes niveles de dificultad y progresión.",
+        "Multijugador multiplataforma mediante conexión de red local, según compatibilidad.",
+        "Correcciones de errores y mejoras de estabilidad.",
+        "Ajustes relacionados con el funcionamiento multijugador.",
+        "Controles táctiles personalizables.",
+        "Compatibilidad con mandos externos."
+      ],
+      "links": [
+        {
+          "label": "Terraria 1.4.6.2 para Android",
+          "url": "https://www.mediafire.com/file/c6ooqa05tc6ns62/Terraria-v1.4.6.2.1_by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "terraria-1-4-6-2.png"
+    },
+    {
       "id": "terraria-1-4-6-1-pc",
       "name": "Terraria",
       "version": "1.4.6.1",
