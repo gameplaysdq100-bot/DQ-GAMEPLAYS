@@ -1212,6 +1212,34 @@
       "image": "poppy-playtime-capitulo-3-v1-0-25.png"
     },
     {
+      "id": "poppy-playtime-chapter-5-1-0-20",
+      "name": "Poppy Playtime Chapter 5",
+      "version": "1.0.20",
+      "platform": "Android",
+      "category": "Terror y aventura",
+      "icon": "🧸",
+      "short": "Enfréntate al Prototype y sobrevive a los horrores que esconden las profundidades de Playtime Co.",
+      "description": "Poppy Playtime Chapter 5 continúa la aterradora aventura dentro de la fábrica Playtime Co. Explora nuevas zonas, resuelve acertijos, utiliza las herramientas del GrabPack y sobrevive a la persecución de Huggy Wuggy mientras descubres los secretos del Prototype. Esta versión incluye mejoras de rendimiento y estabilidad para dispositivos Android.",
+      "features": [
+        "Versión 1.0.20 para Android",
+        "Nuevas zonas para explorar",
+        "Enfréntate a Huggy Wuggy y al Prototype",
+        "Resuelve acertijos y supera obstáculos",
+        "Nuevas herramientas y funciones del GrabPack",
+        "Mejoras de rendimiento y estabilidad",
+        "Corrección de cierres inesperados",
+        "Compatibilidad ampliada con dispositivos Android",
+        "Menor consumo de memoria"
+      ],
+      "links": [
+        {
+          "label": "Poppy Playtime Capítulo 5 v1.0.20 para Android",
+          "url": "https://www.mediafire.com/file/veyqql4l7hx1q28/Poppy-Playtime-Chapter-5-v1.0.20-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "poppy-playtime-chapter-5-1-0-20.png"
+    },
+    {
       "id": "poppy-playtime-chapter-5-1-0-19",
       "name": "Poppy Playtime Chapter 5",
       "version": "1.0.19",
