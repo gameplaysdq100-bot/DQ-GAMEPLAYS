@@ -1726,6 +1726,33 @@
       "image": "the-bloop-addon-minecraft.png"
     },
     {
+      "id": "hollow-knight-silksong-1-2-0",
+      "name": "Hollow Knight: Silksong",
+      "version": "1.2.0",
+      "platform": "Android",
+      "category": "Aventura y acción",
+      "icon": "🦋",
+      "short": "Acompaña a Hornet en una aventura llena de peligros por el misterioso reino de Pharloom.",
+      "description": "Hollow Knight: Silksong es una aventura de acción y exploración en 2D protagonizada por Hornet. Explora un enorme reino desconocido, enfréntate a peligrosos enemigos, descubre secretos, consigue nuevas habilidades y supera desafiantes combates contra jefes. Esta adaptación no oficial permite disfrutar de la aventura en dispositivos Android.",
+      "features": [
+        "Versión 1.2.0 para Android",
+        "Control táctil",
+        "Explora el reino de Pharloom",
+        "Enfréntate a numerosos enemigos y jefes",
+        "Descubre nuevas habilidades y herramientas",
+        "Exploración y plataformas en 2D",
+        "Aventura con elementos de acción",
+        "Compatible con dispositivos Android ARM64"
+      ],
+      "links": [
+        {
+          "label": "Hollow Knight: Silksong para Android",
+          "url": "https://www.mediafire.com/file/fxt3mtmr9efeozi/Silksong-v1.2.0-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "hollow-knight-silksong-1-2-0.png"
+    },
+    {
       "id": "my-boy-gba-emulator-2-1-1",
       "name": "My Boy! - GBA Emulator",
       "version": "2.1.1",
