@@ -748,6 +748,34 @@
       "image": "fnaf-1-v2-0-7.png"
     },
     {
+      "id": "five-nights-at-freddys-pc",
+      "name": "Five Nights at Freddy's",
+      "version": "Última versión",
+      "platform": "PC",
+      "category": "Terror y supervivencia",
+      "icon": "🐻",
+      "short": "Sobrevive cinco noches en Freddy Fazbear's Pizza mientras vigilas a los aterradores animatrónicos.",
+      "description": "Five Nights at Freddy's es un juego de terror y supervivencia desarrollado por Scott Cawthon. Trabaja como guardia de seguridad nocturno en Freddy Fazbear's Pizza y utiliza las cámaras de vigilancia para controlar los movimientos de Freddy, Bonnie, Chica y Foxy. Administra cuidadosamente la electricidad y evita que los animatrónicos lleguen a tu oficina para sobrevivir hasta las 6 de la mañana.",
+      "features": [
+        "Versión más reciente disponible para PC",
+        "Gráficos y ambientación de terror",
+        "Cuatro animatrónicos principales",
+        "Sistema de cámaras de vigilancia",
+        "Administración limitada de electricidad",
+        "Cinco noches de supervivencia",
+        "Noche personalizada y desafíos adicionales",
+        "Efectos de sonido y sustos inesperados",
+        "Compatible con Windows"
+      ],
+      "links": [
+        {
+          "label": "Five Nights at Freddy's 1 para PC",
+          "url": "https://www.mediafire.com/file/ysyqevytme41unq/Five%252BNights%252Bat%252BFreddys%252B1_by_DQ_GAMEPLAYS.rar/file"
+        }
+      ],
+      "image": "five-nights-at-freddys-pc.png"
+    },
+    {
       "id": "fnaf-2-v2-0-7",
       "name": "Five Nights at Freddy's 2",
       "version": "2.0.7",
