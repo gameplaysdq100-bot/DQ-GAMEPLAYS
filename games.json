@@ -1063,6 +1063,37 @@
       "image": "terraria-1-4-6-2.png"
     },
     {
+      "id": "terraria-1-4-6-2-pc",
+      "name": "Terraria",
+      "version": "1.4.6.2",
+      "platform": "PC",
+      "category": "Aventura y supervivencia",
+      "icon": "⛏️",
+      "short": "Explora mundos infinitos, construye, fabrica herramientas y enfréntate a poderosos enemigos.",
+      "description": "Terraria es un juego de aventura, exploración y supervivencia en 2D donde puedes descubrir enormes mundos, recolectar recursos, fabricar armas, construir refugios y combatir contra numerosos enemigos y jefes. La versión 1.4.6.2 incorpora correcciones de errores y mejoras en el multijugador, los servidores y la estabilidad del juego.",
+      "features": [
+        "Versión 1.4.6.2 para PC",
+        "Mejoras y correcciones del sistema Crossplay",
+        "Correcciones en el menú multijugador",
+        "Mejoras en los servidores dedicados",
+        "Corrección de errores de animaciones",
+        "Corrección de problemas con controles",
+        "Mejoras en la localización de idiomas",
+        "Exploración de mundos generados aleatoriamente",
+        "Construcción y fabricación de objetos",
+        "Gran variedad de armas, armaduras y accesorios",
+        "Enfréntate a numerosos jefes y enemigos",
+        "Compatible con modificaciones mediante tModLoader"
+      ],
+      "links": [
+        {
+          "label": "Terraria 1.4.6.2 para PC",
+          "url": "https://www.mediafire.com/file/fdajwekxwiyvecf/terraria_v1.4.6.2_PC.zip/file"
+        }
+      ],
+      "image": "terraria-1-4-6-2-pc.png"
+    },
+    {
       "id": "terraria-1-4-6-1-pc",
       "name": "Terraria",
       "version": "1.4.6.1",
