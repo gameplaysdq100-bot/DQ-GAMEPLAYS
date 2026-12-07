@@ -1688,6 +1688,37 @@
       "image": "bendy-and-the-ink-machine-2-1-0.png"
     },
     {
+      "id": "bendy-lone-wolf-2-0-2",
+      "name": "Bendy: Lone Wolf",
+      "version": "2.0.2",
+      "platform": "Android",
+      "category": "Terror y supervivencia",
+      "icon": "🐺",
+      "short": "Acompaña a Boris en una aterradora aventura de supervivencia por los oscuros pasillos del estudio de animación.",
+      "description": "Bendy: Lone Wolf es un juego de terror y supervivencia protagonizado por Boris, quien deberá explorar los misteriosos pasillos del estudio de animación mientras escapa del implacable Demonio de Tinta. Recolecta suministros, fabrica armas, coloca trampas y enfréntate a criaturas de tinta en escenarios que cambian constantemente. La versión 2.0.2 incorpora correcciones de errores y mejoras en la experiencia de juego.",
+      "features": [
+        "Versión 2.0.2 para Android",
+        "Controla a Boris, el lobo solitario",
+        "Escapa del aterrador Demonio de Tinta",
+        "Explora escenarios generados proceduralmente",
+        "Enfréntate a monstruosas criaturas de tinta",
+        "Recolecta suministros y fabrica armas",
+        "Utiliza trampas para sobrevivir",
+        "Descubre los secretos del estudio de animación",
+        "Sistema de combate mejorado",
+        "Gráficos y ambientación de terror",
+        "Corrección de errores del minijuego Fuseball",
+        "Mejoras de reproducción de vídeo con auriculares Bluetooth"
+      ],
+      "links": [
+        {
+          "label": "Bendy Lone Wolf 2.0.2 para Android",
+          "url": "https://www.mediafire.com/file/gsoq11zisudf2io/Lone-Wolf-v2.0.2-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "bendy-lone-wolf-2-0-2.png"
+    },
+    {
       "id": "little-nightmares-1-4",
       "name": "Little Nightmares",
       "version": "1.4",
