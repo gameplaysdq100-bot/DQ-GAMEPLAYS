@@ -1,6 +1,41 @@
 {
   "games": [
     {
+      "id": "minecraft-26-70",
+      "name": "Minecraft",
+      "version": "26.70",
+      "platform": "Android",
+      "category": "Aventura y construcción",
+      "icon": "⛏️",
+      "short": "Explora mundos infinitos, construye todo lo que imagines y vive aventuras en Minecraft.",
+      "description": "Minecraft es un videojuego de mundo abierto donde puedes explorar diferentes biomas, recolectar recursos, construir estructuras y enfrentarte a criaturas. La versión 26.70 incorpora nuevos bloques decorativos, mejoras en la jugabilidad, ajustes de accesibilidad y numerosas correcciones de errores para ofrecer una experiencia más completa.",
+      "features": [
+        "Versión 26.70 para Android",
+        "Nuevos bloques y elementos decorativos",
+        "Mejoras en la generación de estructuras",
+        "Correcciones de errores de bloques",
+        "Mejoras en la interfaz de usuario",
+        "Ajustes de accesibilidad y narración de pantalla",
+        "Mejoras en el Marketplace",
+        "Correcciones de errores en el multijugador",
+        "Mejoras de estabilidad y rendimiento",
+        "Exploración de mundos infinitos",
+        "Modo supervivencia y creativo",
+        "Compatibilidad con complementos y paquetes de texturas"
+      ],
+      "links": [
+        {
+          "label": "Minecraft 26.70 + Música",
+          "url": "https://www.mediafire.com/file/57i2op38zfhdh6p/Minecraft-v1.26.70-musica-by_DQ_GAMEPLAYS.apk/file"
+        },
+        {
+          "label": "Minecraft 26.70",
+          "url": "https://www.mediafire.com/file/vpciytwq84bkxyo/Minecraft-v1.26.70-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "minecraft-26-70.png"
+    },
+    {
       "id": "minecraft-26-66",
       "name": "Minecraft",
       "version": "26.66",
