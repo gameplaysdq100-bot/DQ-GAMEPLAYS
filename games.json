@@ -1945,6 +1945,36 @@
         }
       ],
       "image": "my-boy-gba-emulator-2-1-1.png"
+    },
+    {
+      "id": "choo-choo-charles-1-0-2",
+      "name": "Choo-Choo Charles",
+      "version": "1.0.2",
+      "platform": "Android",
+      "category": "Terror y supervivencia",
+      "icon": "🚂",
+      "short": "Sobrevive a la persecución de Charles, un aterrador tren araña sediento de sangre.",
+      "description": "Choo-Choo Charles es un juego de terror y supervivencia en el que debes explorar una misteriosa isla mientras intentas sobrevivir al ataque de Charles, un tren monstruoso con patas de araña. Recorre las vías ferroviarias, completa misiones, ayuda a los habitantes, recolecta chatarra y mejora tu locomotora con armas, velocidad y blindaje para enfrentarte a esta aterradora criatura.",
+      "features": [
+        "Versión 1.0.2 para Android",
+        "Explora una isla de mundo abierto",
+        "Enfréntate al aterrador Charles",
+        "Conduce y mejora tu locomotora",
+        "Consigue armas y recursos",
+        "Completa misiones principales y secundarias",
+        "Recolecta chatarra para mejorar el tren",
+        "Descubre secretos y lugares ocultos",
+        "Combates contra enemigos peligrosos",
+        "Ambientación de terror y supervivencia",
+        "Correcciones de errores y mejoras de estabilidad"
+      ],
+      "links": [
+        {
+          "label": "Choo-Choo Charles 1.0.2 para Android",
+          "url": "https://www.mediafire.com/file/ccaib7ozuahw5db/Choo-Choo-Charles-v1.0.2-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "choo-choo-charles-1-0-2.jpg"
     }
   ]
 }
