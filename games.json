@@ -1314,6 +1314,36 @@
       "image": "poppy-playtime-capitulo-1-v1-0-18.png"
     },
     {
+      "id": "poppy-playtime-chapter-3-1-0-43",
+      "name": "Poppy Playtime Chapter 3",
+      "version": "1.0.43",
+      "platform": "Android",
+      "category": "Terror y aventura",
+      "icon": "🧸",
+      "short": "Adéntrate en la Guardería y sobrevive a las aterradoras criaturas que habitan bajo Playtime Co.",
+      "description": "Poppy Playtime Chapter 3 continúa la aventura de terror dentro de Playtime Co. Explora la Guardería, un antiguo orfanato abandonado, resuelve desafiantes acertijos y escapa de las aterradoras criaturas que acechan en la oscuridad. Utiliza las nuevas funciones del GrabPack, consigue una máscara de gas para atravesar el humo rojo y descubre los secretos más oscuros de la fábrica de juguetes.",
+      "features": [
+        "Versión 1.0.43 para Android",
+        "Explora la misteriosa Guardería (Playcare)",
+        "Enfréntate a CatNap y otras criaturas",
+        "Nuevas funciones y mejoras del GrabPack",
+        "Utiliza la máscara de gas para atravesar el humo rojo",
+        "Resuelve acertijos y mecanismos",
+        "Descubre secretos de Playtime Co.",
+        "Gráficos 3D y ambientación de terror",
+        "Controles adaptados para dispositivos móviles",
+        "Modo para un jugador",
+        "Correcciones y mejoras de estabilidad"
+      ],
+      "links": [
+        {
+          "label": "Poppy Playtime Capítulo 3 v1.0.43 para android",
+          "url": "https://www.mediafire.com/file/gqhmzsk4r1sjh26/Poppy-Playtime-Chapter-3-v1.0.43-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "poppy-playtime-chapter-3-1-0-43.png"
+    },
+    {
       "id": "poppy-playtime-capitulo-3-v1-0-25",
       "name": "Poppy Playtime Capítulo 3",
       "version": "1.0.25",
