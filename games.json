@@ -1454,6 +1454,36 @@
       "image": "poppy-playtime-capitulo-5-android-v1-0-17.png"
     },
     {
+      "id": "poppy-playtime-chapter-4-1-0-7",
+      "name": "Poppy Playtime Chapter 4",
+      "version": "1.0.7",
+      "platform": "Android",
+      "category": "Terror y aventura",
+      "icon": "🧸",
+      "short": "Desciende a las profundidades de Playtime Co. y sobrevive a los nuevos horrores que se esconden en la fábrica.",
+      "description": "Poppy Playtime Chapter 4 continúa la aterradora aventura dentro de Playtime Co. Explora instalaciones subterráneas desconocidas, descubre nuevos personajes y aliados, resuelve desafiantes acertijos y enfréntate a criaturas aterradoras. Investiga los oscuros secretos de la compañía y descubre más sobre los experimentos que dieron origen a los monstruos de la fábrica.",
+      "features": [
+        "Versión 1.0.7 para Android",
+        "Explora las profundidades de Playtime Co.",
+        "Nuevos personajes y posibles aliados",
+        "Enfréntate a nuevas criaturas aterradoras",
+        "Resuelve acertijos y mecanismos",
+        "Descubre secretos sobre los experimentos",
+        "Nuevas zonas para explorar",
+        "Gráficos 3D y ambientación de terror",
+        "Controles adaptados para dispositivos móviles",
+        "Modo para un jugador",
+        "Mejoras de estabilidad y rendimiento"
+      ],
+      "links": [
+        {
+          "label": "Poppy Playtime Capítulo 4 v1.0.7 para Android",
+          "url": "https://www.mediafire.com/file/e5lanxxymywlhoj/Poppy_Playtime_Chapter_4_v1.0.7_By_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "poppy-playtime-chapter-4-1-0-7.png"
+    },
+    {
       "id": "poppy-playtime-capitulo-4-v1-0-5",
       "name": "Poppy Playtime Capítulo 4",
       "version": "1.0.5",
