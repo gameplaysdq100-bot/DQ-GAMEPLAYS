@@ -1,6 +1,41 @@
 {
   "games": [
     {
+      "id": "minecraft-26-71",
+      "name": "Minecraft",
+      "version": "26.71",
+      "platform": "Android",
+      "category": "Aventura y construcción",
+      "icon": "⛏️",
+      "short": "Explora mundos infinitos, construye todo lo que imagines y vive nuevas aventuras en Minecraft.",
+      "description": "Minecraft es un videojuego de mundo abierto donde puedes explorar diferentes biomas, recolectar recursos, construir estructuras y enfrentarte a criaturas. La versión 26.71 incorpora un parche de mantenimiento que soluciona problemas con los compostadores, los cofres dobles, los paquetes de recursos y algunos cierres inesperados. También introduce un menú principal renovado que se está implementando progresivamente.",
+      "features": [
+        "Versión 26.71 para Android",
+        "Corrección de errores en los compostadores",
+        "Solución al problema visual de los cofres dobles",
+        "Mejoras de estabilidad y rendimiento",
+        "Corrección de cierres inesperados",
+        "Solución a problemas de activación de paquetes de recursos",
+        "Menú principal renovado",
+        "Mejoras en la interfaz de usuario",
+        "Exploración de mundos infinitos",
+        "Modo supervivencia y creativo",
+        "Compatibilidad con complementos y paquetes de texturas",
+        "Multijugador entre plataformas compatibles"
+      ],
+      "links": [
+        {
+          "label": "Minecraft 26.71 + Música",
+          "url": "https://www.mediafire.com/file/agrfyhkkebojnjs/Minecraft-v1.26.71.1-musica-by_DQ_GAMEPLAYS.apk/file"
+        },
+        {
+          "label": "Minecraft 26.71",
+          "url": "https://www.mediafire.com/file/qxu00kwqqeth4s2/Minecraft-v1.26.71.1-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "minecraft-26-71.png"
+    },
+    {
       "id": "minecraft-26-70",
       "name": "Minecraft",
       "version": "26.70",
