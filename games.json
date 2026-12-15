@@ -867,6 +867,36 @@
       "image": "fnaf-2-v2-0-7.png"
     },
     {
+      "id": "five-nights-at-freddys-2-pc",
+      "name": "Five Nights at Freddy's 2",
+      "version": "Última versión",
+      "platform": "PC",
+      "category": "Terror y supervivencia",
+      "icon": "🐻",
+      "short": "Sobrevive en Freddy Fazbear's Pizza mientras nuevos y antiguos animatrónicos intentan atraparte.",
+      "description": "Five Nights at Freddy's 2 es un juego de terror y supervivencia desarrollado por Scott Cawthon. Trabaja como guardia de seguridad nocturno en la nueva Freddy Fazbear's Pizza y vigila los movimientos de los animatrónicos mediante las cámaras de seguridad. Utiliza la máscara de Freddy para engañarlos, controla la caja musical de la Marioneta y sobrevive hasta las 6 de la mañana.",
+      "features": [
+        "Última versión disponible para PC",
+        "Nuevos y antiguos animatrónicos",
+        "Sistema de cámaras de vigilancia",
+        "Máscara de Freddy para protegerte",
+        "Caja musical para mantener alejada a la Marioneta",
+        "Linterna para iluminar los pasillos",
+        "Cinco noches de supervivencia",
+        "Noches adicionales y desafíos",
+        "Nuevos sustos y mecánicas de terror",
+        "Ambientación oscura y efectos de sonido",
+        "Compatible con Windows"
+      ],
+      "links": [
+        {
+          "label": "Five Nights at Freddy's 2 para PC",
+          "url": "https://www.mediafire.com/file/2v9icq5mps81jma/Five%252BNights%252Bat%252BFreddys%252B2-by_DQ_GAMEPLAYS.rar/file"
+        }
+      ],
+      "image": "five-nights-at-freddys-2-pc.png"
+    },
+    {
       "id": "fnaf-sister-location-v2-0-5",
       "name": "Five Nights at Freddy's: Sister Location",
       "version": "2.0.5",
