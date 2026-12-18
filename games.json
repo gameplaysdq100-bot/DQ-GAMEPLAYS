@@ -2100,6 +2100,38 @@
         }
       ],
       "image": "choo-choo-charles-1-0-2.jpg"
+    },
+    {
+  "id": "naruto-ultimate-ninja-storm-1-2-10",
+      "name": "NARUTO: Ultimate Ninja STORM",
+      "version": "1.2.10",
+      "platform": "Android",
+      "category": "Acción y aventura",
+      "icon": "🍥",
+      "short": "Revive las aventuras de Naruto Uzumaki y participa en emocionantes combates ninja en 3D.",
+      "description": "NARUTO: Ultimate Ninja STORM es un juego de acción y combates en 3D basado en la popular serie de Naruto. Revive las historias y batallas de la infancia de Naruto Uzumaki, explora la Aldea Oculta de la Hoja, completa misiones y enfréntate a poderosos rivales utilizando técnicas ninja y ataques especiales. Disfruta de diferentes personajes, espectaculares habilidades y emocionantes combates.",
+      "features": [
+        "Versión 1.2.10 para Android",
+        "Gráficos y combates en 3D",
+        "Modo Ultimate Mission",
+        "Modo Free Battle",
+        "25 personajes jugables",
+        "10 personajes de apoyo",
+        "Explora la Aldea Oculta de la Hoja",
+        "Utiliza técnicas ninjutsu y ataques definitivos",
+        "Controles táctiles adaptados para móviles",
+        "Opciones de control casual y manual",
+        "Sistema de guardado automático",
+        "Modo para un jugador",
+        "Compatible con juego sin conexión después de la descarga inicial"
+      ],
+      "links": [
+        {
+          "label": "Naruto Ultimate Ninja Storm 1.2.10 para Android",
+          "url": "https://www.mediafire.com/file/9f883eky8t2bpsu/Ultimate-Ninja-STORM-v1.2.10-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "naruto-ultimate-ninja-storm-1-2-10.png"
     }
   ]
 }
