@@ -36,6 +36,40 @@
       "image": "minecraft-26-71.png"
     },
     {
+      "id": "minecraft-patched-26-71",
+      "name": "Minecraft Patched",
+      "version": "26.71",
+      "platform": "Android",
+      "category": "Aventura y construcción",
+      "icon": "⛏️",
+      "short": "Disfruta Minecraft con compatibilidad ampliada para shaders y gráficos personalizables.",
+      "description": "Minecraft Patched 26.71 es una edición modificada de Minecraft Bedrock para Android, orientada a mejorar la compatibilidad con shaders y paquetes de recursos gráficos. Explora mundos infinitos, construye estructuras, sobrevive a criaturas y disfruta de una experiencia personalizada. Esta versión está basada en Minecraft Bedrock 26.71, que incorpora correcciones de errores en los compostadores, cofres dobles, paquetes de recursos y estabilidad del juego.",
+      "features": [
+        "Versión 26.71 para Android",
+        "Edición Minecraft Patched",
+        "Compatibilidad ampliada con shaders",
+        "Opciones de personalización gráfica",
+        "Compatible con paquetes de texturas",
+        "Correcciones de errores de la versión 26.71",
+        "Mejoras de estabilidad y rendimiento",
+        "Exploración de mundos infinitos",
+        "Modo supervivencia y creativo",
+        "Construcción y fabricación de objetos",
+        "Multijugador compatible según la modificación"
+      ],
+      "links": [
+        {
+          "label": "Minecraft Patched 26.71 + Música",
+          "url": "https://www.mediafire.com/file/cqnz2gtaf62290p/Minecraft-patched-1.26.71-Musica_by_DQ_GAMEPLAYS.apk/file"
+        },
+        {
+          "label": "Minecraft Patched 26.71",
+          "url": "https://www.mediafire.com/file/mbi0kd8vcxl51kt/Minecraft-patched-1.26.71_by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "minecraft-patched-26-71.png"
+    },
+    {
       "id": "minecraft-26-70",
       "name": "Minecraft",
       "version": "26.70",
