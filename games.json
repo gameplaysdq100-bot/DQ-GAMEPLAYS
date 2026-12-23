@@ -1077,6 +1077,36 @@
       "image": "fnaf-3-v2-0-4.png"
     },
     {
+      "id": "five-nights-at-freddys-3-pc",
+      "name": "Five Nights at Freddy's 3",
+      "version": "1.031",
+      "platform": "PC",
+      "category": "Terror y supervivencia",
+      "icon": "🐻",
+      "short": "Sobrevive en Fazbear's Fright mientras Springtrap intenta atraparte en una aterradora atracción de terror.",
+      "description": "Five Nights at Freddy's 3 es un juego de terror y supervivencia desarrollado por Scott Cawthon. Treinta años después del cierre de Freddy Fazbear's Pizza, una atracción de terror llamada Fazbear's Fright intenta revivir las antiguas leyendas. Trabaja como guardia nocturno, vigila las cámaras de seguridad, controla los sistemas de ventilación y evita que Springtrap llegue hasta tu oficina. Sobrevive durante cinco noches y descubre los oscuros secretos que esconde la atracción.",
+      "features": [
+        "Versión 1.031 para PC",
+        "Springtrap como principal antagonista",
+        "Sistema de cámaras de vigilancia",
+        "Control de ventilación y sistemas de audio",
+        "Alucinaciones de antiguos animatrónicos",
+        "Cinco noches de supervivencia",
+        "Modo Nightmare y desafíos adicionales",
+        "Minijuegos secretos",
+        "Múltiples finales y secretos",
+        "Efectos de sonido y ambientación de terror",
+        "Compatible con Windows"
+      ],
+      "links": [
+        {
+          "label": "Five Nights at Freddy's 3 para PC",
+          "url": "https://www.mediafire.com/file/y9z5x0p47s7gyr6/Five%252BNights%252Bat%252BFreddys%252B3_by_DQ_GAMEPLAYS.rar/file"
+        }
+      ],
+      "image": "five-nights-at-freddys-3-pc.png"
+    },
+    {
       "id": "fnaf-4-v2-0-4",
       "name": "Five Nights at Freddy's 4",
       "version": "2.0.4",
