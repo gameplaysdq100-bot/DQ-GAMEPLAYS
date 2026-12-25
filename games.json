@@ -1123,11 +1123,43 @@
       ],
       "links": [
         {
-          "label": "Five Nights at Freddy's 3 v2.0.4 para Android",
+          "label": "Five Nights at Freddy's 4 v2.0.4 para Android",
           "url": "https://www.mediafire.com/file/fkdoodgxdx0eswi/fnaf-4_2.0.4.apk/file"
         }
       ],
       "image": "fnaf-4-v2-0-4.png"
+    },
+    {
+      "id": "five-nights-at-freddys-4-halloween-edition-pc",
+      "name": "Five Nights at Freddy's 4 + Halloween Edition",
+      "version": "1.1",
+      "platform": "PC",
+      "category": "Terror y supervivencia",
+      "icon": "🎃",
+      "short": "Enfréntate a tus peores pesadillas y sobrevive a los aterradores animatrónicos de la edición Halloween.",
+      "description": "Five Nights at Freddy's 4 + Halloween Edition es una edición especial del cuarto capítulo de la saga de terror creada por Scott Cawthon. Sobrevive dentro de una habitación mientras criaturas aterradoras intentan entrar por las puertas, el armario y la cama. Utiliza tu linterna, escucha cuidadosamente los sonidos y evita que los animatrónicos te atrapen. La edición Halloween incorpora cambios visuales, nuevos personajes y desafíos especiales que amplían la experiencia original.",
+      "features": [
+        "Versión 1.1 para PC",
+        "Incluye la Halloween Edition",
+        "Nightmare Bonnie y Nightmare Chica con diseños especiales",
+        "Nightmare Mangle y Nightmarionne",
+        "Jack-O-Bonnie y Jack-O-Chica",
+        "Nightmare Balloon Boy en minijuegos",
+        "Nuevos desafíos y contenido especial",
+        "Sobrevive a cinco noches de terror",
+        "Utiliza la linterna para defenderte",
+        "Escucha la respiración de los animatrónicos",
+        "Explora secretos y minijuegos",
+        "Dos opciones de lanzamiento: edición estándar y Halloween",
+        "Compatible con Windows"
+      ],
+      "links": [
+        {
+          "label": "Five Nights at Freddy's 4 para PC",
+          "url": "https://www.mediafire.com/file/2qwlf0c3xslhwdl/fnaf4%252Bhalloween%252Bedition_by_DQ_GAMEPLAYS.rar/file"
+        }
+      ],
+      "image": "five-nights-at-freddys-4-halloween-edition-pc.png"
     },
     {
       "id": "poppy-playtime-capitulo-2-v1-42",
