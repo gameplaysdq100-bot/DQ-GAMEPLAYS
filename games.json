@@ -989,6 +989,36 @@
       "image": "fnaf-sister-location-v2-0-5.jpg"
     },
     {
+      "id": "five-nights-at-freddys-sister-location-pc",
+      "name": "Five Nights at Freddy's: Sister Location",
+      "version": "Última versión",
+      "platform": "PC",
+      "category": "Terror y supervivencia",
+      "icon": "🎪",
+      "short": "Adéntrate en Circus Baby's Pizza World y sobrevive a los peligrosos animatrónicos de una instalación subterránea.",
+      "description": "Five Nights at Freddy's: Sister Location es un juego de terror y supervivencia desarrollado por Scott Cawthon. Trabaja como técnico nocturno en una instalación subterránea donde se encuentran algunos de los animatrónicos más peligrosos. Completa tareas, explora diferentes instalaciones, sigue las instrucciones de HandUnit y descubre los oscuros secretos de Circus Baby y sus compañeros. Sobrevive a cada noche y descubre la verdad detrás de los experimentos.",
+      "features": [
+        "Última versión disponible para PC",
+        "Explora las instalaciones de Circus Baby's Entertainment and Rental",
+        "Conoce a Circus Baby, Ballora, Funtime Freddy y Funtime Foxy",
+        "Completa tareas durante diferentes noches",
+        "Escenarios y mecánicas de juego variadas",
+        "Modo Custom Night",
+        "Desafíos y niveles de dificultad adicionales",
+        "Minijuegos secretos",
+        "Descubre secretos y diferentes acontecimientos de la historia",
+        "Ambientación de terror y suspenso",
+        "Compatible con Windows"
+      ],
+      "links": [
+        {
+          "label": "Five Nights at Freddy's Sister Location para PC",
+          "url": "https://www.mediafire.com/file/a03mwwybu9fwjv4/Fnaf-Sister_Location_by_DQ_GAMEPLAYS.rar/file"
+        }
+      ],
+      "image": "five-nights-at-freddys-sister-location-pc.png"
+    },
+    {
       "id": "fnaf-pizzeria-simulator-1-0-8",
       "name": "Five Nights at Freddy's: Pizzeria Simulator",
       "version": "1.0.8",
