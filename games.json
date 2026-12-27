@@ -1050,6 +1050,38 @@
       "image": "fnaf-pizzeria-simulator-1-0-8.png"
     },
     {
+      "id": "five-nights-at-freddys-pizzeria-simulator-pc",
+      "name": "Five Nights at Freddy's: Pizzeria Simulator",
+      "version": "Última versión",
+      "platform": "PC",
+      "category": "Terror y simulación",
+      "icon": "🍕",
+      "short": "Construye tu propia pizzería durante el día y sobrevive a los aterradores animatrónicos durante la noche.",
+      "description": "Five Nights at Freddy's: Pizzeria Simulator es la sexta entrega principal de la saga creada por Scott Cawthon. Administra tu propia pizzería, compra máquinas recreativas, instala decoraciones, diseña atracciones y aumenta las ganancias de tu negocio. Sin embargo, cuando llega la noche tendrás que completar tareas mientras evitas a peligrosos animatrónicos que acechan en las instalaciones. Descubre secretos, toma decisiones importantes y descubre los diferentes finales de esta aterradora aventura.",
+      "features": [
+        "Última versión disponible para PC",
+        "Construye y administra tu propia pizzería",
+        "Compra decoraciones y máquinas recreativas",
+        "Diseña atracciones y administra el restaurante",
+        "Recupera y examina animatrónicos abandonados",
+        "Enfréntate a Scrap Baby, Molten Freddy, Scraptrap y Lefty",
+        "Completa tareas durante las noches",
+        "Sistema de gestión económica",
+        "Minijuegos y actividades adicionales",
+        "Múltiples finales y secretos ocultos",
+        "Decisiones que afectan el desarrollo de la historia",
+        "Ambientación de terror y supervivencia",
+        "Compatible con Windows"
+      ],
+      "links": [
+        {
+          "label": "Five Nights at Freddy's Pizerria Simulator para PC",
+          "url": "https://www.mediafire.com/file/ewcjxmzc03q9xdb/Fnaf-pizzeria-simulator_by_DQ_GAMEPLAYS.rar/file"
+        }
+      ],
+      "image": "five-nights-at-freddys-pizzeria-simulator-pc.png"
+    },
+    {
       "id": "ultimate-custom-night-1-0-9",
       "name": "Ultimate Custom Night",
       "version": "1.0.9",
