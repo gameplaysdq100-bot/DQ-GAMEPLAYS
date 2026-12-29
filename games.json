@@ -1115,6 +1115,38 @@
       "image": "ultimate-custom-night-1-0-9.png"
     },
     {
+      "id": "ultimate-custom-night-pc",
+      "name": "Ultimate Custom Night",
+      "version": "Última versión",
+      "platform": "PC",
+      "category": "Terror y supervivencia",
+      "icon": "🐻",
+      "short": "Enfréntate a 50 animatrónicos diferentes y crea tus propios desafíos en la noche más aterradora de FNAF.",
+      "description": "Ultimate Custom Night es un juego de terror y supervivencia desarrollado por Scott Cawthon. Enfréntate a una combinación de 50 animatrónicos provenientes de diferentes entregas de Five Nights at Freddy's. Personaliza la dificultad de cada personaje, administra los sistemas de seguridad de tu oficina y utiliza diferentes herramientas para sobrevivir hasta las 6 de la mañana. Supera desafiantes retos, desbloquea escenas especiales y demuestra tus habilidades en el famoso desafío 50/20.",
+      "features": [
+        "Última versión disponible para PC",
+        "50 animatrónicos seleccionables",
+        "Dificultad personalizable de 0 a 20",
+        "16 desafíos especiales",
+        "Desafío extremo 50/20",
+        "Diferentes herramientas de supervivencia",
+        "Sistema de cámaras y ventilación",
+        "Gestión de energía y temperatura",
+        "Compra de objetos con Faz-Coins",
+        "Aspectos de oficina desbloqueables",
+        "Escenas especiales y secretos",
+        "Voces de diferentes personajes de FNAF",
+        "Compatible con Windows"
+      ],
+      "links": [
+        {
+          "label": "Five Nights at Freddy's Ultimate Custom Night para PC",
+          "url": "https://www.mediafire.com/file/47kp1bxtq6pfzlp/ultimate-custom-night.rar/file"
+        }
+      ],
+      "image": "ultimate-custom-night-pc.png"
+    },
+    {
       "id": "fnaf-3-v2-0-4",
       "name": "Five Nights at Freddy's 3",
       "version": "2.0.4",
