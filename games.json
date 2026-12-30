@@ -2199,6 +2199,39 @@
       "image": "the-bloop-addon-minecraft.png"
     },
     {
+      "id": "hollow-knight-1-3-2-0",
+      "name": "Hollow Knight",
+      "version": "1.3.2.0",
+      "platform": "Android",
+      "category": "Aventura y acción",
+      "icon": "🦋",
+      "short": "Explora el misterioso reino de Hallownest y enfréntate a peligrosas criaturas en esta aventura metroidvania.",
+      "description": "Hollow Knight es una aventura de acción y exploración en 2D ambientada en el misterioso reino subterráneo de Hallownest. Explora cavernas, descubre ciudades olvidadas, consigue nuevas habilidades y enfréntate a poderosos enemigos y jefes. Esta adaptación comunitaria para Android incorpora controles táctiles personalizables, compatibilidad ampliada con modificaciones y mejoras de rendimiento.",
+      "features": [
+        "Versión 1.3.2.0 para Android",
+        "Port no oficial desarrollado por Team Spore",
+        "Controles táctiles personalizables",
+        "Compatibilidad estable con sistemas de 64 bits",
+        "Compatibilidad ampliada con mods",
+        "Nuevo instalador y administrador de modificaciones",
+        "Importación y copia de seguridad de partidas",
+        "Nuevos niveles de configuración gráfica",
+        "Texturas optimizadas",
+        "Compatibilidad con controles externos",
+        "Explora el reino de Hallownest",
+        "Enfréntate a numerosos enemigos y jefes",
+        "Desbloquea habilidades y amuletos",
+        "Aventura metroidvania sin conexión"
+      ],
+      "links": [
+        {
+          "label": "Hollow Knight v1.3.2.0 para Android",
+          "url": "https://www.mediafire.com/file/44txlrn7jwz6uq3/Hollow-Knight-v1.3.2.0-by_DQ_GAMEPLAYS.apk/file"
+        }
+      ],
+      "image": "hollow-knight-1-3-2-0.png"
+    },
+    {
       "id": "hollow-knight-silksong-1-2-0",
       "name": "Hollow Knight: Silksong",
       "version": "1.2.0",
